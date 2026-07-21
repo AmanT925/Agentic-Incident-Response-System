@@ -1,0 +1,4 @@
+# Optional: only needed if DATABASE_URL is set to use pgvector/Postgres
+# instead of the default in-memory vector index.
+psycopg2-binary==2.9.12
+pgvector==0.3.2

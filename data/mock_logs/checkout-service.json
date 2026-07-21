@@ -1,0 +1,24 @@
+{
+  "service": "checkout-service",
+  "baseline_error_rate_pct": 0.4,
+  "baseline_requests_per_minute": 1200,
+  "window_minutes": 15,
+  "timeseries": [
+    {"minute": -14, "requests": 1180, "errors": 5},
+    {"minute": -13, "requests": 1205, "errors": 4},
+    {"minute": -12, "requests": 1190, "errors": 6},
+    {"minute": -11, "requests": 1210, "errors": 5},
+    {"minute": -10, "requests": 1195, "errors": 7},
+    {"minute": -9,  "requests": 1220, "errors": 4},
+    {"minute": -8,  "requests": 1188, "errors": 6},
+    {"minute": -7,  "requests": 1203, "errors": 5},
+    {"minute": -6,  "requests": 1197, "errors": 8},
+    {"minute": -5,  "requests": 1211, "errors": 42},
+    {"minute": -4,  "requests": 1225, "errors": 190},
+    {"minute": -3,  "requests": 1240, "errors": 410},
+    {"minute": -2,  "requests": 1233, "errors": 520},
+    {"minute": -1,  "requests": 1250, "errors": 610},
+    {"minute": 0,   "requests": 1260, "errors": 640}
+  ],
+  "avg_users_per_request": 0.85
+}
